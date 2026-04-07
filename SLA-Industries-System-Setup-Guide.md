@@ -59,6 +59,7 @@ Full test suite:
 >```bash
 >npm test
 
+
 6) Validate in Foundry
 Launch Foundry.
 Open a world using this system.
@@ -76,4 +77,5 @@ Open inventory and use a consumable/drug action.
 8) Useful Reference Links
 Foundry development docs: https://foundryvtt.wiki/en/development
 Foundry knowledge base: https://foundryvtt.com/kb/
+
 Current system manifest: [latest system.json](https://github.com/VacantFanatic/sla-foundry/releases/latest/download/system.json)
