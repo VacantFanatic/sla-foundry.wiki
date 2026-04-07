@@ -20,8 +20,8 @@ If installing manually:
 ---
 ### 3) Local Development Setup (Contributor)
 1. Clone into your Foundry systems directory:
-   ```bash
-   git clone https://github.com/VacantFanatic/sla-foundry.git sla-industries
+> ```bash
+> git clone https://github.com/VacantFanatic/sla-foundry.git sla-industries
 
 Move into the project:
 > ```bash
@@ -35,28 +35,29 @@ Install dependencies:
 The system compiles SCSS into css/sla-industries.css.
 
 One-time build:
-```bash
-npm run build
+> ```bash
+> npm run build
 
 Watch mode during development:
-```bash
-npm run watch
+> ```bash
+> npm run watch
 
 5) Run Tests
 Unit tests:
-
-npm run test:unit
+> ```bash
+> npm run test:unit
 
 Install Playwright browser (first time):
-
-npm run test:e2e:install
+>```bash
+>npm run test:e2e:install
 
 End-to-end tests:
-
-npm run test:e2e
+>```bash
+>npm run test:e2e
 
 Full test suite:
-npm test
+>```bash
+>npm test
 
 6) Validate in Foundry
 Launch Foundry.
