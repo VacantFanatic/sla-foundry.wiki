@@ -22,21 +22,26 @@ If installing manually:
 1. Clone into your Foundry systems directory:
    ```bash
    git clone https://github.com/VacantFanatic/sla-foundry.git sla-industries
+
 Move into the project:
+> ```bash
+> cd sla-industries
 
-cd sla-industries
 Install dependencies:
+> ```bash
+> npm install
 
-npm install
 4) Build and Watch CSS
 The system compiles SCSS into css/sla-industries.css.
 
 One-time build:
-
+```bash
 npm run build
-Watch mode during development:
 
+Watch mode during development:
+```bash
 npm run watch
+
 5) Run Tests
 Unit tests:
 
