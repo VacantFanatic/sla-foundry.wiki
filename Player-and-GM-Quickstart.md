@@ -6,7 +6,7 @@ Use this checklist to get from install to first playable session quickly.
 
 1. Install the `sla-industries` system in Foundry.
 2. Create a world that uses this system.
-3. Verify the world is running on supported Foundry `14.359`.
+3. Verify the world is running on supported Foundry `14.367`.
 
 ## 2) Create Your First Operative
 
