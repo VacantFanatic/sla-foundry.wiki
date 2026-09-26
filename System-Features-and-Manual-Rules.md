@@ -8,9 +8,14 @@ This page clarifies what the system automates and what your table resolves manua
 - Package drag-and-drop logic for package-linked skills and setup.
 - Weapon firing mode handling, recoil impact, and ammo consumption logic.
 - Low-ammo handling for edge cases when firing with limited ammunition.
+- Shields: independent Melee/Ranged PV and Resistance, applied only when a Shield Craft check
+  succeeds on that hit.
+- Melee reserve dice and target defense inputs (Combat Defense, Acrobatics) that reduce the
+  attacker's pool before rolling.
 - Drug consume actions that reduce quantity and post effect context to chat.
 - Ebb discipline/formula roll support with computed dice pools.
-- Active Effects support on actors and items.
+- Active Effects support on actors and items, including a persistent roll modifier applied to
+  every roll type.
 
 ## Manual at the Table
 
