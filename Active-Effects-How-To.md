@@ -1,36 +1,45 @@
-# Active Effects How-To
+# Player and GM Quickstart
 
-Use Active Effects for temporary modifiers and condition-linked changes.
+Use this checklist to get from install to first playable session quickly.
 
-## Edit vs Play Mode
+## 1) Install and Enable
 
-- **Edit mode** shows base scores configured on the sheet.
-- **Play mode** shows effective values after enabled effects are applied.
+1. Install the `sla-industries` system in Foundry.
+2. Create a world that uses this system.
+3. Verify the world is running on supported Foundry `14.367`.
 
-## Preferred Stat Keys
+## 2) Create Your First Operative
 
-For core stats, use:
+1. Create an actor of type `Character`.
+2. Open Compendiums and drag a **Species** item onto the actor.
+3. Drag a **Package** item onto the actor.
+4. Review generated stats and skills, then adjust within allowed limits.
 
-- `system.stats.str.bonus`
-- `system.stats.dex.bonus`
-- `system.stats.know.bonus`
-- `system.stats.conc.bonus`
-- `system.stats.cha.bonus`
-- `system.stats.cool.bonus`
+## 3) Prepare Combat Basics
 
-Use **Add** mode with positive or negative integer values.
+1. Add at least one weapon and matching magazine/ammo if needed.
+2. For ranged attacks, choose the firing mode before rolling.
+3. For melee attacks, optionally reserve dice for defense.
 
-## Other Supported Key Patterns
+## 4) Roll at the Table
 
-- Damage reduction style modifiers: `system.wounds.damageReduction` with **Add** mode.
+1. Click the roll icon from the sheet.
+2. Confirm modifiers (range, recoil, defense inputs, conditions).
+3. Review success die, skill dice, and margin of success in chat.
 
-## Best Practices
+## 5) Know What Is Still Manual
 
-- Use `*.bonus` fields for temporary changes instead of overwriting base `*.value`.
-- Name effects with source and intent (for example, `Drug: Shatter (+DEX)`).
-- Keep one effect focused per rule source when possible.
-- Test enable/disable behavior on a throwaway actor before session use.
+- Treatment tests are tracked as notes/ratings but rolled manually.
+- Addiction tests are not automated and are resolved manually.
 
-## Optional Tools
+## 6) Recommended Optional Modules
 
-- [Autocomplete Inline Properties](https://foundryvtt.com/packages/autocomplete-inline-properties/) helps discover key paths during setup.
+- [Tokenizer](https://foundryvtt.com/packages/vtta-tokenizer/)
+- [Autocomplete Inline Properties](https://foundryvtt.com/packages/autocomplete-inline-properties/)
+
+## First Session Checklist
+
+- At least one actor has species and package applied.
+- A weapon roll has been tested in chat.
+- Drug/consumable workflow has been tested if used in the scenario.
+- GM confirms condition/effect handling approach before play.
