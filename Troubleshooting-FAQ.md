@@ -1,39 +1,45 @@
-# Troubleshooting FAQ
+# Player and GM Quickstart
 
-## Effects are not changing stats
+Use this checklist to get from install to first playable session quickly.
 
-- Confirm the effect is enabled.
-- Confirm you are viewing Play mode instead of Edit mode.
-- Confirm key path and change mode are correct (prefer `*.bonus` with Add).
+## 1) Install and Enable
 
-## A roll result seems wrong
+1. Install the `sla-industries` system in Foundry.
+2. Create a world that uses this system.
+3. Verify the world is running on supported Foundry `14.367`.
 
-- Re-check selected firing mode and current ammo.
-- Verify temporary modifiers and conditions are still active/valid.
-- Confirm target defense/manual inputs were entered as intended.
+## 2) Create Your First Operative
 
-## Item button does nothing
+1. Create an actor of type `Character`.
+2. Open Compendiums and drag a **Species** item onto the actor.
+3. Drag a **Package** item onto the actor.
+4. Review generated stats and skills, then adjust within allowed limits.
 
-- Verify item type supports that action in the current context.
-- Ensure required linked data exists (for example, magazine/ammo pairing).
-- Re-open sheet once after item edits to ensure latest data context.
+## 3) Prepare Combat Basics
 
-## Sheet values differ between users
+1. Add at least one weapon and matching magazine/ammo if needed.
+2. For ranged attacks, choose the firing mode before rolling.
+3. For melee attacks, optionally reserve dice for defense.
 
-- Check GM/player permissions and ownership.
-- Ensure both users are on the same world and system version.
+## 4) Roll at the Table
 
-## Migration concerns after update
+1. Click the roll icon from the sheet.
+2. Confirm modifiers (range, recoil, defense inputs, conditions).
+3. Review success die, skill dice, and margin of success in chat.
 
-- Review [Migration Notes](./Migration-Notes.md).
-- Back up world data before major updates.
+## 5) Know What Is Still Manual
 
-## Where to report issues
+- Treatment tests are tracked as notes/ratings but rolled manually.
+- Addiction tests are not automated and are resolved manually.
 
-Open an issue in the project repository with:
+## 6) Recommended Optional Modules
 
-- World Foundry version
-- System version
-- Actor/item type involved
-- Reproduction steps
-- Screenshots or chat log excerpts when available
+- [Tokenizer](https://foundryvtt.com/packages/vtta-tokenizer/)
+- [Autocomplete Inline Properties](https://foundryvtt.com/packages/autocomplete-inline-properties/)
+
+## First Session Checklist
+
+- At least one actor has species and package applied.
+- A weapon roll has been tested in chat.
+- Drug/consumable workflow has been tested if used in the scenario.
+- GM confirms condition/effect handling approach before play.
