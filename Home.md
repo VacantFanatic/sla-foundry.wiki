@@ -16,7 +16,7 @@ This wiki is intended to help three audiences:
 
 ## Version Support
 
-- **Foundry Core:** `14.359`
+- **Foundry Core:** `14.367`
 - **System:** `sla-industries`
 
 ## Quick Links
@@ -31,9 +31,10 @@ This wiki is intended to help three audiences:
 
 ### Developer Guide
 
-- [Developer Architecture](./Developer-Architecture.md)
-- [Contributing and Release Workflow](./Contributing-and-Release-Workflow.md)
-- [Migration Notes](./Migration-Notes.md)
+- [Developer Architecture](https://github.com/VacantFanatic/sla-foundry/blob/main/.docs/DEVELOPER.md)
+- [Contributing Workflow](https://github.com/VacantFanatic/sla-foundry/blob/main/CONTRIBUTING.md)
+- [Release Process](https://github.com/VacantFanatic/sla-foundry/blob/main/.docs/RELEASE.md)
+- [Migration Notes](https://github.com/VacantFanatic/sla-foundry/blob/main/.docs/DEVELOPER.md#migration-system)
 - [Compatibility Matrix](./Compatibility-Matrix.md)
 
 ## Where to Start
